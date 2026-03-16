@@ -1,0 +1,37 @@
+{
+    "include": [
+        "./"
+    ],
+    "exclude": [
+        "node_modules",
+        "dist"
+    ],
+    "compilerOptions": {
+        "module": "nodenext",
+        "moduleResolution": "nodenext",
+        "target": "esnext",
+        "lib": [
+            "esnext"
+        ],
+        "strict": true,
+        "declaration": true,
+        "declarationMap": true,
+        "sourceMap": true,
+        "esModuleInterop": true,
+        "skipLibCheck": true,
+        "forceConsistentCasingInFileNames": true,
+        "resolveJsonModule": true,
+        "outDir": "dist",
+        "paths": {
+            "*": [
+                "./*"
+            ],
+            "@secureflow/mcp-core": [
+                "./node_modules/@secureflow/mcp-core/src/index.ts"
+            ],
+            "@secureflow/mcp-server/_shims": [
+                "./src/shimsNode.ts"
+            ]
+        }
+    }
+}
